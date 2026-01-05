@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  color: aqua;
+}
+
+body {
+  line-height: 1.6;
+  
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: #673ff8;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  z-index: 100;
+}
+
+header nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+header nav a:hover {
+  color: #000207;
+}
+
+.hero {
+  height: 100vh;
+  background-image: url('bg-image.gif');
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: #111;
+  color: white;
+  cursor: pointer;
+}
+
+.section {
+  padding: 80px 50px;
+  text-align: center;
+  background-color: antiquewhite;
+}
+
+.section h2{
+  text-align: left;
+  color: #00ffcc;
+}
+
+.section p{
+  text-align: left;
+  color:#000
+}
+.dark {
+  background: #111;
+  color: rgb(7, 6, 6);
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 30px;
+  border-radius: 8px;
+  min-width: 200px;
+}
+
+.dark .card {
+  background: #222;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+form button {
+  padding: 10px;
+  background: #030a09;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+}
