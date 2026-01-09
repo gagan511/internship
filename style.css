@@ -2,76 +2,90 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, sans-serif;
-  color: aqua;
+  font-family: "Courier New", Courier, monospace;
+}
+
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   line-height: 1.6;
-  
+  overflow-y: scroll;
 }
 
 header {
   position: fixed;
   width: 100%;
   top: 0;
-  background: #673ff8;
-  color: #fff;
+  background: #343efb;
+  color: white;
   display: flex;
   justify-content: space-between;
+  text-align: right;
+  align-items: center;
   padding: 15px 50px;
   z-index: 100;
 }
 
 header nav a {
-  color: #fff;
+  color: #ffffff;
   margin-left: 20px;
   text-decoration: none;
+  font-weight: bold;
 }
 
 header nav a:hover {
-  color: #000207;
+  color:red
 }
+
 
 .hero {
   height: 100vh;
-  background-image: url('bg-image.gif');
-  color: white;
+  background-image: url("bg-image.gif");
+  color: aqua;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
+  font-size: larger;
+  font-weight: bolder;
 }
 
 .hero button {
   margin-top: 20px;
   padding: 12px 25px;
   border: none;
-  background: #111;
+  background: #0a0101;
   color: white;
   cursor: pointer;
+  font-size: large;
 }
+
 
 .section {
-  padding: 80px 50px;
+  height: 100vh;
+  padding: 120px 50px 50px;
   text-align: center;
-  background-color: antiquewhite;
+  background-color: #ffffff;
+  scroll-snap-align: start;
 }
 
-.section h2{
+.section h2 {
   text-align: left;
-  color: #00ffcc;
+  color: aqua;
 }
 
-.section p{
+.section p {
   text-align: left;
-  color:#000
+  color: #000;
 }
+
 .dark {
   background: #111;
   color: rgb(7, 6, 6);
-  text-align: center;
 }
 
 .cards {
@@ -100,7 +114,8 @@ form {
   flex-direction: column;
 }
 
-form input, form textarea {
+form input,
+form textarea {
   margin: 10px 0;
   padding: 10px;
 }
@@ -117,4 +132,40 @@ footer {
   color: #aaa;
   text-align: center;
   padding: 20px;
+}
+
+body.dark-mode {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+body.dark-mode header {
+  background: #020617;
+}
+
+body.dark-mode .section {
+  background: #020617;
+}
+
+body.dark-mode .hero {
+  color: #e5e7eb;
+}
+
+body.dark-mode .card {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+body.dark-mode footer {
+  background: #020617;
+  color: #9ca3af;
+}
+
+#theme-toggle {
+  margin-left: 20px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
 }

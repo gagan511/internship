@@ -1,66 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width", initial-scale="1.0"/>
-        <title>portfolio & business landing page</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <header>
-            <div class="logo">Portfolio</div>
-            <nav>
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </nav>
-        </header>
-        <section id="home" class="hero">
-        <h1 > Hi iam gagan, a fullstack developer</h1>
-        <button onclick="scrollToSection('contact')">Hire me</button>
-        </section>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gagan poojary</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-        <section id="about" class="section">
-            <h1>About me</h1>
-            <h2>A bit about me</h2>
-            <p>I am a motivated Full Stack Developer fresher with hands-on experience in building responsive web applications.<br> 
-            I’m passionate about coding, problem-solving, and continuously improving my skills to create efficient and modern digital solutions.</p>
-        </section>
+  <body>
+    <header>
+      <div class="logo">Portfolio</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-        <section id="services" class="section dark">
-            <h1>Services</h1>
-            <div class="cards">
-                <div class="card">Website Design</div>
-                <div class="card">Responsive Layout</div>
-                <div class="card">Fast Performance</div>
-            </div>
-        </section>
+      <button id="theme-toggle">🌙</button>
+    </header>
 
-        <section id="projects" class="section">
-            <h1>My projects</h1>
-            <div class="cards">
-                <div class="cards">project one</div>
-                <div class="cards">project two</div>
-                <div class="cards">project three</div>
-            </div>
-        </section>
+    <section id="home" class="hero">
+      <h1>Hi iam gagan, a fullstack developer</h1>
+      <button onclick="scrollToSection('contact')">Hire me</button>
+    </section>
 
-        <section id="contact" class="section dark">
-            <h1>contact</h1><br>
-            <form>
-                <input type="text" placeholder="your name" required><br>
-                <input type="emial" placeholder="your email" required><br>
-                <textarea placeholder="your message"></textarea>
-                <button type="submit">send</button>
-            </form>
-        </section>
+    <section id="about" class="section">
+      <h1>About me</h1><br /><br />
+      <h2>A bit about me</h2>
+      <p>
+        I am a motivated Full Stack Developer fresher with hands-on experience in
+        building responsive web applications I’m passionate about coding,
+        problem-solving, and continuously improving my skills to create
+        efficient and modern digital solutions.
+      </p><br />
+      <p>
+        As a fresher, I have worked on personal and practice projects that helped
+        me understand complete application flow—from designing clean UI
+        components to handling APIs, databases, and backend functionality.
+      </p>
+    </section>
 
-        <footer>
-            <h5>&copy;Gagan. All rights reserved.</h2>
-        </footer>
-        <script src="script.js">
-        </script>
-    </body>
+    <section id="services" class="section dark">
+      <h1>Services</h1>
+      <div class="cards">
+        <div class="card">Web application development</div>
+        <div class="card">backend development</div>
+        <div class="card">mobile application development</div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h1>My projects</h1>
+      <div class="cards">
+        <div class="card">project one</div>
+        <div class="card">project two</div>
+        <div class="card">project three</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section dark">
+      <h1>contact</h1><br />
+      <form>
+        <input type="text" placeholder="your name" required /><br />
+        <input type="email" placeholder="your email" required /><br />
+        <textarea placeholder="your message"></textarea>
+        <button type="submit">send</button>
+      </form>
+    </section>
+
+    <footer>
+      <h5>&copy;Gagan. All rights reserved.</h5>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>
